@@ -157,11 +157,11 @@ Think **Everything + WizTree**, built straight into a modern, keyboard-first fil
 - **Verify a download:** Every release includes `SHA256SUMS.txt`:
   ```powershell
   # Windows (PowerShell)
-  Get-FileHash .\Strider_0.1.15_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Strider_0.1.16_x64-setup.exe -Algorithm SHA256
   ```
   ```bash
   # macOS
-  shasum -a 256 Strider_0.1.15_aarch64.dmg
+  shasum -a 256 Strider_0.1.16_aarch64.dmg
   ```
 
 ---
