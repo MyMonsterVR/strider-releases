@@ -2,12 +2,13 @@
 
 # Strider
 
-**A blazing-fast file explorer for Windows & macOS — with instant folder sizes, millisecond search, dual-pane split view, built-in previews, and native shell integration.**
+**A blazing-fast file explorer for Windows, macOS & Linux — with instant folder sizes, millisecond search, dual-pane split view, built-in previews, and native shell integration.**
 
 [![Latest Release](https://img.shields.io/github/v/release/MyMonsterVR/strider-releases?style=flat-square&label=Latest%20Release&color=2563eb)](https://github.com/MyMonsterVR/strider-releases/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/MyMonsterVR/strider-releases/total?style=flat-square&label=Downloads&color=16a34a)](https://github.com/MyMonsterVR/strider-releases/releases)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D6?style=flat-square&logo=windows&logoColor=white)](#windows-10--11-64-bit)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon-000000?style=flat-square&logo=apple&logoColor=white)](#macos-apple-silicon)
+[![Linux](https://img.shields.io/badge/Linux-x64-FCC624?style=flat-square&logo=linux&logoColor=black)](#linux-64-bit)
 
 **[Download Latest Release](https://github.com/MyMonsterVR/strider-releases/releases/latest)** · **[Feature Highlights](#features)** · **[Install Guide](#install)** · **[Search Syntax](#search-syntax--shortcuts)** · **[Report an Issue](https://github.com/MyMonsterVR/strider-releases/issues)**
 
@@ -102,6 +103,20 @@ Think **Everything + WizTree**, built straight into a modern, keyboard-first fil
 3. The Mac build isn't notarized by Apple yet, so macOS will block it on first launch — allow it in **System Settings → Privacy & Security → Open Anyway**.
 4. For full indexing of protected folders (like Desktop, Documents, Downloads, and Trash), click the in-app banner to grant **Full Disk Access** in System Settings, then relaunch.
 
+### Linux (64-bit)
+
+New in 0.1.17. Needs a recent distribution: Ubuntu 24.04, Debian 13, Fedora 40, or newer.
+
+Download the file for your system from the **[latest release](https://github.com/MyMonsterVR/strider-releases/releases/latest)**, then run the command in the folder you saved it to:
+
+| File | For | Install |
+|---|---|---|
+| `Strider_<version>_amd64.deb` | Ubuntu, Debian, Mint | `sudo apt install ./Strider_*_amd64.deb` |
+| `Strider-<version>-1.x86_64.rpm` | Fedora | `sudo dnf install ./Strider-*.x86_64.rpm` |
+| `Strider_<version>_amd64.AppImage` | Other distributions, no install needed | `chmod +x Strider_*.AppImage`, then open it |
+
+Strider doesn't update itself on Linux yet, so download new versions from the release page.
+
 ---
 
 ## Search Syntax & Shortcuts
@@ -162,6 +177,10 @@ Think **Everything + WizTree**, built straight into a modern, keyboard-first fil
   ```bash
   # macOS
   shasum -a 256 Strider_0.1.17_aarch64.dmg
+  ```
+  ```bash
+  # Linux
+  sha256sum Strider_0.1.17_amd64.deb
   ```
 
 ---
