@@ -172,15 +172,15 @@ Strider doesn't update itself on Linux yet, so download new versions from the re
 - **Verify a download:** Every release includes `SHA256SUMS.txt`:
   ```powershell
   # Windows (PowerShell)
-  Get-FileHash .\Strider_0.1.17_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Strider_0.1.18_x64-setup.exe -Algorithm SHA256
   ```
   ```bash
   # macOS
-  shasum -a 256 Strider_0.1.17_aarch64.dmg
+  shasum -a 256 Strider_0.1.18_aarch64.dmg
   ```
   ```bash
   # Linux
-  sha256sum Strider_0.1.17_amd64.deb
+  sha256sum Strider_0.1.18_amd64.deb
   ```
 
 ---
